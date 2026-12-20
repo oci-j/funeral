@@ -39,8 +39,8 @@ importers:
         specifier: ^2.4.0
         version: 2.6.0(vue@3.5.47)
       vue-router:
-        specifier: ^5.7.0
-        version: 5.7.0(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(vue@3.5.47))(rolldown@1.4.0)(vite@8.4.2(@types/node@26.5.1)(yaml@2.9.0))(vue@3.5.47)
+        specifier: ^5.7.4
+        version: 5.7.4(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(vue@3.5.47))(rolldown@1.4.0)(vite@8.4.2(@types/node@26.5.1)(yaml@2.9.0))(vue@3.5.47)
     devDependencies:
       '@eslint/js':
         specifier: ^10.0.1
@@ -1464,14 +1464,14 @@ packages:
     peerDependencies:
       vue: '>=3.0.0'
 
-  vue-router@5.7.0:
-    resolution: {integrity: sha512-58FT+B+MIDJN3dKau4ACRms+gDJYm2P6/AZcRJelLdj3CCytMtqOCtUTWFuCMx6gkP4hM60719Z7WN3p0Bfcbw==}
+  vue-router@5.7.4:
+    resolution: {integrity: sha512-V8JL9fvJjOaJBlJCM54i8Jh3JSutpnoX4D11scOffASWInXrNBu7rGHnOo+2aetysKgkwrvJQDnXHWPa1Li/gw==}
     peerDependencies:
       '@pinia/colada': ^2.0.2
-      '@vue/compiler-sfc': ^3.5.34 || ^3.6.0-0 || ^4.0.0
+      '@vue/compiler-sfc': ^3.5.34 || ^3.6.0-0 || ^4.0.0-0
       pinia: ^3.0.4 || ^4.0.2
       vite: ^7.3.0 || ^8.0.0
-      vue: ^3.5.34 || ^3.6.0-0 || ^4.0.0
+      vue: ^3.5.34 || ^3.6.0-0 || ^4.0.0-0
     peerDependenciesMeta:
       '@pinia/colada':
         optional: true
@@ -2780,7 +2780,7 @@ snapshots:
     dependencies:
       vue: 3.5.47
 
-  vue-router@5.7.0(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(vue@3.5.47))(rolldown@1.4.0)(vite@8.4.2(@types/node@26.5.1)(yaml@2.9.0))(vue@3.5.47):
+  vue-router@5.7.4(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(vue@3.5.47))(rolldown@1.4.0)(vite@8.4.2(@types/node@26.5.1)(yaml@2.9.0))(vue@3.5.47):
     dependencies:
       '@vue-macros/common': 3.1.4(vue@3.5.47)
       '@vue/devtools-api': 8.2.1
